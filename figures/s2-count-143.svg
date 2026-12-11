@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" font-family="sans-serif" font-size="16">
+  <!-- 가로 4칸, 세로 3칸 바둑판 도로. (2, 1)-(2, 2) 세로 도로가 끊겨 있다 -->
+  <rect width="320" height="260" fill="#ffffff"/>
+  <line x1="40" y1="220" x2="280" y2="220" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="40" y1="160" x2="280" y2="160" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="40" y1="100" x2="280" y2="100" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="40" y1="40" x2="280" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="40" y1="220" x2="40" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="100" y1="220" x2="100" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="160" y1="220" x2="160" y2="160" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="160" y1="100" x2="160" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="220" y1="220" x2="220" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="280" y1="220" x2="280" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <circle cx="40" cy="220" r="3.5" fill="#1e2a44"/>
+  <circle cx="280" cy="40" r="3.5" fill="#1e2a44"/>
+  <text x="24" y="238" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="296" y="22" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+</svg>

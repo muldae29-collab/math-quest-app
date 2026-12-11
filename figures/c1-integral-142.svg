@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 202" font-family="sans-serif" font-size="16">
+  <!-- 속도 v(t) 의 그래프: (0, 0), (2, 4), (4, 4), (5, 0), (6, -2), (8, -2), (9, 0) -->
+  <rect width="406" height="202" fill="#ffffff"/>
+  <line x1="30" y1="118" x2="368" y2="118" stroke="#1e2a44" stroke-width="1.5"/>
+  <polygon points="374,118 366,114 366,122" fill="#1e2a44"/>
+  <line x1="40" y1="172" x2="40" y2="16" stroke="#1e2a44" stroke-width="1.5"/>
+  <polygon points="40,10 36,18 44,18" fill="#1e2a44"/>
+  <text x="376" y="136" fill="#1e2a44" text-anchor="middle">t</text>
+  <text x="54" y="18" fill="#1e2a44" text-anchor="middle">v</text>
+  <text x="30" y="136" fill="#1e2a44" text-anchor="middle">O</text>
+  <line x1="108" y1="30" x2="108" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="30" x2="108" y2="30" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="176" y1="30" x2="176" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="30" x2="176" y2="30" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="244" y1="162" x2="244" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="162" x2="244" y2="162" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="312" y1="162" x2="312" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="162" x2="312" y2="162" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="108" y="136" fill="#1e2a44" text-anchor="middle">2</text>
+  <text x="176" y="136" fill="#1e2a44" text-anchor="middle">4</text>
+  <text x="210" y="136" fill="#1e2a44" text-anchor="middle">5</text>
+  <text x="244" y="110" fill="#1e2a44" text-anchor="middle">6</text>
+  <text x="312" y="110" fill="#1e2a44" text-anchor="middle">8</text>
+  <text x="346" y="136" fill="#1e2a44" text-anchor="middle">9</text>
+  <text x="32" y="167" fill="#1e2a44" text-anchor="end">−2</text>
+  <text x="32" y="35" fill="#1e2a44" text-anchor="end">4</text>
+  <polyline points="40,118 108,30 176,30 210,118 244,162 312,162 346,118" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+</svg>
