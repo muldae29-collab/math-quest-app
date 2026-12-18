@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- 개인정보 처리방침(2026-12-04, 구글 플레이 등록 요건). 앱의 '내 수준' 화면 맨 아래·스토어 등록 정보에서 이 주소로 연다.
+     앱이 서버에 보내는 것을 바꾸면(새 컬렉션·새 칸) 이 문서도 같이 고친다 — firestore.rules 의 match 목록과 맞춰 볼 것. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · 수학 퀘스트</title>
+<style>
+  :root { --paper: #f6f4ee; --ink: #141b2d; --soft: #4a5168; --rule: rgba(20,27,45,.12); }
+  @media (prefers-color-scheme: dark) { :root { --paper: #12151d; --ink: #eceae3; --soft: #a9adb9; --rule: rgba(236,234,227,.14); } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.7 -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 28px 0 6px; padding-top: 12px; border-top: 1px solid var(--rule); }
+  p, li { color: var(--soft); }
+  b { color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--rule); }
+  th { color: var(--ink); white-space: nowrap; }
+  td { color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+<h1>개인정보 처리방침</h1>
+<p>수학 퀘스트(이하 '앱') · 시행일 2026년 12월 4일</p>
+
+<h2>1. 한 줄 요약</h2>
+<p>앱은 <b>이름·전화번호·이메일·위치·광고 식별자를 받지 않습니다.</b> 광고와 사용 분석 도구도 없습니다.
+공부 기록은 기본적으로 <b>휴대폰 안에만</b> 저장되고, 가족 연결·매일 알림·풀이 채점을 직접 켠 경우에만 아래 항목이 서버에 저장됩니다.</p>
+
+<h2>2. 처리하는 정보와 목적</h2>
+<table>
+  <tr><th>언제</th><th>무엇을</th><th>왜</th></tr>
+  <tr><td>항상(기기 안)</td><td>공부 기록·점수·약속·설정</td><td>앱 기능. 휴대폰 밖으로 나가지 않습니다</td></tr>
+  <tr><td>가족 연결을 켜면</td><td>기기별 익명 계정 식별자, 가족 안 호칭(예: 엄마), 아이 공부 기록 사본, 응원·약속·승인, 용돈 받을 곳 링크(입력한 경우)</td><td>보호자·가족 폰에서 아이 기록을 보고 응원·승인하기 위해</td></tr>
+  <tr><td>매일 알림을 켜면</td><td>알림 받을 주소(브라우저가 만든 값), 알림 시각, 마지막 공부한 날</td><td>정한 시각에 공부 알림을 보내기 위해(그날 공부했으면 보내지 않음)</td></tr>
+  <tr><td>풀이 채점을 쓰면<br>(허용된 가족만)</td><td>연습장에 쓴 풀이 그림, 문제 번호</td><td>어느 줄에서 틀렸는지 알려 주기 위해. <b>그림은 채점이 끝나면 바로 지우고</b>, 결과는 앱이 가져간 뒤 지웁니다(가져가지 않아도 7일 뒤 삭제)</td></tr>
+</table>
+<p>익명 계정은 구글 계정·전화번호와 연결되지 않은, 기기마다 자동으로 만들어지는 번호입니다.</p>
+
+<h2>3. 보관 기간과 파기</h2>
+<ul>
+  <li>앱의 <b>'내 수준' 화면 맨 아래 → [내 자료 모두 지우기]</b>를 누르면 기기 안 기록과 서버의 자료(익명 계정 포함)를 즉시 지웁니다.
+    아이 기기에서 지우면 가족 연결 자료 전체가, 보호자·가족 기기에서 지우면 그 사람이 남긴 응원·승인·가족 자리가 지워집니다.</li>
+  <li>앱을 지우면 기기 안 기록도 함께 지워집니다.</li>
+  <li>그 밖의 서버 자료는 위 방법으로 지울 때까지 보관합니다. 쓰이지 않은 가족 초대 코드는 24시간 뒤 쓸 수 없게 되고 이후 지웁니다.</li>
+</ul>
+
+<h2>4. 처리 위탁과 국외 이전</h2>
+<p>서버 저장과 익명 로그인은 <b>Google LLC의 Firebase</b>(Cloud Firestore·Authentication)를 씁니다. 자료는 Google의 해외 데이터센터에 저장될 수 있으며, 위 2번 항목이 앱을 쓰는 동안 암호화된 연결(HTTPS)로 전송됩니다.
+풀이 채점은 개발자 가정의 컴퓨터에서 실행되는 프로그램이 처리하며, 그림을 외부 인공지능 서비스로 보내지 않습니다.
+이 밖에 제3자에게 제공하지 않습니다.</p>
+
+<h2>5. 아동의 개인정보</h2>
+<p>앱은 중·고등학생의 수학·과학 학습용입니다. 만 14세 미만은 보호자가 앱을 확인하고 함께 설정한 뒤 사용하도록 안내합니다. 앱은 이름·연락처 등 아동을 알아볼 수 있는 정보를 요구하지 않습니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<p>언제든지 앱 안에서 자료를 지울 수 있고(3번), 처리 내용에 대한 문의·열람·정정·삭제 요청은 아래 연락처로 보내 주시면 됩니다.</p>
+
+<h2>7. 연락처</h2>
+<p>개인정보 보호 책임자: 수학 퀘스트 개발자 · 이메일 <a id="contact" href="mailto:mdtube29@gmail.com">mdtube29@gmail.com</a></p>
+
+<h2>8. 바뀌는 경우</h2>
+<p>이 방침을 바꾸면 이 페이지에 시행일과 함께 알립니다.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" font-family="sans-serif" font-size="16">
+  <!-- m3-trig-48: 반지름 1 인 사분원, AB ⊥ x축, CD ⊥ x축 -->
+  <rect width="320" height="230" fill="#ffffff"/>
+  <line x1="45.0" y1="195.0" x2="235.0" y2="195.0" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="45.0" y1="195.0" x2="45.0" y2="30.0" stroke="#1e2a44" stroke-width="2"/>
+  <path d="M 195.0 195.0 A 150 150 0 0 0 45.0 45.0" fill="none" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="45.0" y1="195.0" x2="195.0" y2="69.1" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="159.9" y1="98.6" x2="159.9" y2="195.0" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="195.0" y1="195.0" x2="195.0" y2="69.1" stroke="#1e2a44" stroke-width="2"/>
+  <polyline points="150.9,195.0 150.9,186.0 159.9,186.0" fill="none" stroke="#1e2a44" stroke-width="1.5"/>
+  <polyline points="186.0,195.0 186.0,186.0 195.0,186.0" fill="none" stroke="#1e2a44" stroke-width="1.5"/>
+  <path d="M 73.0 195.0 A 28 28 0 0 0 66.4 177.0" fill="none" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="78.0" y="189.0" fill="#1e2a44" font-size="15">x</text>
+  <text x="29.0" y="213.0" fill="#1e2a44">O</text>
+  <text x="145.9" y="90.6" fill="#1e2a44">A</text>
+  <text x="153.9" y="213.0" fill="#1e2a44">B</text>
+  <text x="191.0" y="213.0" fill="#1e2a44">C</text>
+  <text x="201.0" y="73.1" fill="#1e2a44">D</text>
+  <text x="29.0" y="51.0" fill="#1e2a44" font-size="14">1</text>
+  <text x="225.0" y="189.0" fill="#6a7184" font-size="13">x축</text>
+</svg>

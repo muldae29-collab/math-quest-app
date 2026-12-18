@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" font-family="sans-serif" font-size="16">
+  <!-- m3-trig-74: 두 지점 A, B 에서 탑 꼭대기 P 를 올려본각 30°, 60° -->
+  <rect width="320" height="220" fill="#ffffff"/>
+  <line x1="20.0" y1="185.0" x2="300.0" y2="185.0" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="280.0" y1="185.0" x2="280.0" y2="46.4" stroke="#1e2a44" stroke-width="4"/>
+  <line x1="40.0" y1="185.0" x2="280.0" y2="46.4" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="200.0" y1="185.0" x2="280.0" y2="46.4" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 4"/>
+  <polyline points="271.0,185.0 271.0,176.0 280.0,176.0" fill="none" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="70.0" y="179.0" fill="#1e2a44" font-size="14">30°</text>
+  <text x="212.0" y="177.0" fill="#1e2a44" font-size="14">60°</text>
+  <text x="34.0" y="205.0" fill="#1e2a44">A</text>
+  <text x="194.0" y="205.0" fill="#1e2a44">B</text>
+  <text x="274.0" y="205.0" fill="#1e2a44">Q</text>
+  <text x="288.0" y="52.4" fill="#1e2a44">P</text>
+  <text x="102.0" y="205.0" fill="#1e2a44" font-size="14">20 m</text>
+</svg>

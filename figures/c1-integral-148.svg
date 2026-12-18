@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 246" font-family="sans-serif" font-size="16">
+  <!-- 속도 v(t) 의 그래프: (0, 0), (1, -4), (2, -4), (3, 0), (5, 4), (8, 4) -->
+  <rect width="372" height="246" fill="#ffffff"/>
+  <line x1="30" y1="118" x2="334" y2="118" stroke="#1e2a44" stroke-width="1.5"/>
+  <polygon points="340,118 332,114 332,122" fill="#1e2a44"/>
+  <line x1="40" y1="216" x2="40" y2="16" stroke="#1e2a44" stroke-width="1.5"/>
+  <polygon points="40,10 36,18 44,18" fill="#1e2a44"/>
+  <text x="342" y="136" fill="#1e2a44" text-anchor="middle">t</text>
+  <text x="54" y="18" fill="#1e2a44" text-anchor="middle">v</text>
+  <text x="30" y="136" fill="#1e2a44" text-anchor="middle">O</text>
+  <line x1="74" y1="206" x2="74" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="206" x2="74" y2="206" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="108" y1="206" x2="108" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="206" x2="108" y2="206" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="210" y1="30" x2="210" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="30" x2="210" y2="30" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="312" y1="30" x2="312" y2="118" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="40" y1="30" x2="312" y2="30" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="74" y="110" fill="#1e2a44" text-anchor="middle">1</text>
+  <text x="108" y="110" fill="#1e2a44" text-anchor="middle">2</text>
+  <text x="142" y="136" fill="#1e2a44" text-anchor="middle">3</text>
+  <text x="210" y="136" fill="#1e2a44" text-anchor="middle">5</text>
+  <text x="312" y="136" fill="#1e2a44" text-anchor="middle">8</text>
+  <text x="32" y="211" fill="#1e2a44" text-anchor="end">−4</text>
+  <text x="32" y="35" fill="#1e2a44" text-anchor="end">4</text>
+  <polyline points="40,118 74,206 108,206 142,118 210,30 312,30" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+</svg>

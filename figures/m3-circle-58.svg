@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 삼각형 ABC 와 내접원, 내접원에 접하는 직선 PQ -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="197.7" y1="28.0" x2="42.3" y2="172.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="42.3" y1="172.0" x2="277.7" y2="172.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="277.7" y1="172.0" x2="197.7" y2="28.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="183.5" cy="116.6" r="55.4" fill="none" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="165.6" y1="57.7" x2="218.9" y2="66.2" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="197.7" cy="28.0" r="2.6" fill="#1e2a44"/>
+  <circle cx="42.3" cy="172.0" r="2.6" fill="#1e2a44"/>
+  <circle cx="277.7" cy="172.0" r="2.6" fill="#1e2a44"/>
+  <circle cx="165.6" cy="57.7" r="2.6" fill="#1e2a44"/>
+  <circle cx="218.9" cy="66.2" r="2.6" fill="#1e2a44"/>
+  <text x="201.2" y="14.5" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="29.2" y="176.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <text x="290.4" y="177.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <text x="153.6" y="55.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">P</text>
+  <text x="230.9" y="64.2" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">Q</text>
+</svg>
