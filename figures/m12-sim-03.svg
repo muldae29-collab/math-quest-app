@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 삼각형 ABC 와 BC 에 평행한 선분 DE -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="130.0" y1="30.0" x2="60.0" y2="170.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="60.0" y1="170.0" x2="260.0" y2="170.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="260.0" y1="170.0" x2="130.0" y2="30.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="83.3" y1="123.3" x2="216.7" y2="123.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="130.0" cy="30.0" r="2.6" fill="#1e2a44"/>
+  <text x="127.3" y="17.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="60.0" cy="170.0" r="2.6" fill="#1e2a44"/>
+  <text x="48.5" y="176.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <circle cx="260.0" cy="170.0" r="2.6" fill="#1e2a44"/>
+  <text x="272.0" y="175.1" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <circle cx="83.3" cy="123.3" r="2.6" fill="#1e2a44"/>
+  <text x="69.3" y="123.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <circle cx="216.7" cy="123.3" r="2.6" fill="#1e2a44"/>
+  <text x="230.7" y="123.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">E</text>
+  <text x="95.9" y="71.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">6</text>
+  <text x="60.9" y="141.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">3</text>
+  <text x="182.1" y="68.5" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">8</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" font-family="sans-serif" font-size="16">
+  <rect width="340" height="260" fill="#ffffff"/>
+  <line x1="30.0" y1="159.3" x2="30.0" y2="167.3" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="100.0" y1="159.3" x2="100.0" y2="167.3" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="240.0" y1="159.3" x2="240.0" y2="167.3" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="310.0" y1="159.3" x2="310.0" y2="167.3" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="230.0" x2="174.0" y2="230.0" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="196.7" x2="174.0" y2="196.7" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="130.0" x2="174.0" y2="130.0" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="96.7" x2="174.0" y2="96.7" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="63.3" x2="174.0" y2="63.3" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="166.0" y1="30.0" x2="174.0" y2="30.0" stroke="#1e2a44" stroke-width="1.2"/>
+  <line x1="30.0" y1="163.3" x2="322.0" y2="163.3" stroke="#1e2a44" stroke-width="1.5"/>
+  <line x1="170.0" y1="230.0" x2="170.0" y2="18.0" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="324.0" y="155.3" fill="#1e2a44">x</text>
+  <text x="178.0" y="22.0" fill="#1e2a44">y</text>
+  <text x="158.0" y="181.3" fill="#1e2a44" text-anchor="middle">O</text>
+  <text x="30.0" y="183.3" fill="#1e2a44" font-size="13" text-anchor="middle">−2</text>
+  <text x="100.0" y="183.3" fill="#1e2a44" font-size="13" text-anchor="middle">−1</text>
+  <text x="240.0" y="183.3" fill="#1e2a44" font-size="13" text-anchor="middle">1</text>
+  <text x="310.0" y="183.3" fill="#1e2a44" font-size="13" text-anchor="middle">2</text>
+  <text x="157.0" y="235.0" fill="#1e2a44" font-size="13" text-anchor="end">−2</text>
+  <text x="157.0" y="201.7" fill="#1e2a44" font-size="13" text-anchor="end">−1</text>
+  <text x="157.0" y="135.0" fill="#1e2a44" font-size="13" text-anchor="end">1</text>
+  <text x="157.0" y="101.7" fill="#1e2a44" font-size="13" text-anchor="end">2</text>
+  <text x="157.0" y="68.3" fill="#1e2a44" font-size="13" text-anchor="end">3</text>
+  <text x="157.0" y="35.0" fill="#1e2a44" font-size="13" text-anchor="end">4</text>
+  <line x1="30.0" y1="130.0" x2="170.0" y2="63.3" stroke="#1e2a44" stroke-width="2.2"/>
+  <line x1="170.0" y1="130.0" x2="310.0" y2="196.7" stroke="#1e2a44" stroke-width="2.2"/>
+  <circle cx="170.0" cy="63.3" r="4" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="170.0" cy="96.7" r="4" fill="#1e2a44" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="170.0" cy="130.0" r="4" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+</svg>

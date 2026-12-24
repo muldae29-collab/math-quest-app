@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 가로 3, 세로 5 인 직사각형과 세로 변을 지나는 회전축 -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="160.0" y1="184.0" x2="160.0" y2="16.0" stroke="#1e2a44" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <line x1="160.0" y1="160.0" x2="232.0" y2="160.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="232.0" y1="160.0" x2="232.0" y2="40.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="232.0" y1="40.0" x2="160.0" y2="40.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="160.0" y1="40.0" x2="160.0" y2="160.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="196.0" y="172.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">3</text>
+  <text x="244.0" y="100.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">5</text>
+  <text x="130.0" y="20.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="14">회전축</text>
+</svg>

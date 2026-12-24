@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- △ABC(AB 9, AC 11, BC 10) 의 내심 I 를 지나고 BC 에 평행한 DE -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <circle cx="138.0" cy="127.9" r="48.1" fill="none" stroke="#1e2a44" stroke-width="1" stroke-dasharray="4 4"/>
+  <polygon points="121.0,31.8 70.0,176.0 240.0,176.0" fill="none" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="87.0" y1="127.9" x2="200.3" y2="127.9" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="138.0" y1="127.9" x2="70.0" y2="176.0" stroke="#1e2a44" stroke-width="1.4"/>
+  <line x1="138.0" y1="127.9" x2="240.0" y2="176.0" stroke="#1e2a44" stroke-width="1.4"/>
+  <circle cx="121.0" cy="31.8" r="2.6" fill="#1e2a44"/>
+  <text x="121.0" y="18.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="70.0" cy="176.0" r="2.6" fill="#1e2a44"/>
+  <text x="60.8" y="185.2" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <circle cx="240.0" cy="176.0" r="2.6" fill="#1e2a44"/>
+  <text x="249.2" y="185.2" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <circle cx="87.0" cy="127.9" r="2.6" fill="#1e2a44"/>
+  <text x="74.0" y="127.9" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <circle cx="200.3" cy="127.9" r="2.6" fill="#1e2a44"/>
+  <text x="213.3" y="127.9" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">E</text>
+  <circle cx="138.0" cy="127.9" r="2.6" fill="#1e2a44"/>
+  <text x="138.0" y="141.9" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">I</text>
+</svg>

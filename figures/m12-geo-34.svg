@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- AD ∥ BC 인 사다리꼴(AD : BC = 2 : 3)과 대각선의 교점 O -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <polygon points="85.0,50.0 40.0,170.0 280.0,170.0 245.0,50.0" fill="none" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="85.0" y1="50.0" x2="280.0" y2="170.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="40.0" y1="170.0" x2="245.0" y2="50.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="85.0" cy="50.0" r="2.6" fill="#1e2a44"/>
+  <text x="77.2" y="39.6" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="245.0" cy="50.0" r="2.6" fill="#1e2a44"/>
+  <text x="252.8" y="39.6" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <circle cx="40.0" cy="170.0" r="2.6" fill="#1e2a44"/>
+  <text x="32.2" y="180.4" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <circle cx="280.0" cy="170.0" r="2.6" fill="#1e2a44"/>
+  <text x="287.8" y="180.4" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <circle cx="163.0" cy="98.0" r="2.6" fill="#1e2a44"/>
+  <text x="163.0" y="82.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">O</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 사다리꼴 ABCD (AD ∥ BC) 와 두 다리의 중점 M, N 을 이은 선분 -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="76.4" y1="44.3" x2="30.0" y2="155.7" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="30.0" y1="155.7" x2="290.0" y2="155.7" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="290.0" y1="155.7" x2="225.0" y2="44.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="225.0" y1="44.3" x2="76.4" y2="44.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="53.2" y1="100.0" x2="257.5" y2="100.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="76.4" cy="44.3" r="2.6" fill="#1e2a44"/>
+  <text x="65.6" y="37.1" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="30.0" cy="155.7" r="2.6" fill="#1e2a44"/>
+  <text x="18.1" y="160.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <circle cx="290.0" cy="155.7" r="2.6" fill="#1e2a44"/>
+  <text x="301.9" y="160.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <circle cx="225.0" cy="44.3" r="2.6" fill="#1e2a44"/>
+  <text x="234.9" y="35.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <circle cx="53.2" cy="100.0" r="2.6" fill="#1e2a44"/>
+  <text x="39.2" y="100.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">M</text>
+  <circle cx="257.5" cy="100.0" r="2.6" fill="#1e2a44"/>
+  <text x="271.5" y="100.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">N</text>
+  <text x="150.7" y="32.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">8</text>
+  <text x="160.0" y="167.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central" font-size="15">14</text>
+</svg>

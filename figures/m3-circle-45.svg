@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 원 밖의 점 P 에서 그은 두 접선과 작은 호 위의 점 C 에서의 접선 -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <circle cx="102.4" cy="100.0" r="72.0" fill="none" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="289.6" y1="100.0" x2="130.1" y2="33.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="289.6" y1="100.0" x2="130.1" y2="166.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="159.3" y1="45.7" x2="193.6" y2="140.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="102.4" cy="100.0" r="2.6" fill="#1e2a44"/>
+  <circle cx="130.1" cy="33.5" r="2.6" fill="#1e2a44"/>
+  <circle cx="130.1" cy="166.5" r="2.6" fill="#1e2a44"/>
+  <circle cx="170.1" cy="75.4" r="2.6" fill="#1e2a44"/>
+  <circle cx="159.3" cy="45.7" r="2.6" fill="#1e2a44"/>
+  <circle cx="193.6" cy="140.0" r="2.6" fill="#1e2a44"/>
+  <circle cx="289.6" cy="100.0" r="2.6" fill="#1e2a44"/>
+  <text x="90.4" y="100.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">O</text>
+  <text x="301.6" y="104.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">P</text>
+  <text x="135.5" y="20.6" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="135.5" y="179.4" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <text x="158.1" y="71.4" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <text x="163.3" y="32.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <text x="197.6" y="154.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">E</text>
+</svg>

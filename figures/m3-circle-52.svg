@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 정사각형 ABCD, AB 를 지름으로 하는 반원, D 에서의 접선 DE -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="98.3" y1="161.7" x2="221.7" y2="161.7" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="221.7" y1="161.7" x2="221.7" y2="38.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="221.7" y1="38.3" x2="98.3" y2="38.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="98.3" y1="38.3" x2="98.3" y2="161.7" stroke="#1e2a44" stroke-width="1.8"/>
+  <path d="M221.7,161.7 A61.7,61.7 0 0 0 98.3,161.7" fill="none" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="98.3" y1="38.3" x2="221.7" y2="130.9" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="98.3" cy="161.7" r="2.6" fill="#1e2a44"/>
+  <circle cx="221.7" cy="161.7" r="2.6" fill="#1e2a44"/>
+  <circle cx="221.7" cy="38.3" r="2.6" fill="#1e2a44"/>
+  <circle cx="98.3" cy="38.3" r="2.6" fill="#1e2a44"/>
+  <circle cx="221.7" cy="130.9" r="2.6" fill="#1e2a44"/>
+  <circle cx="197.0" cy="112.3" r="2.6" fill="#1e2a44"/>
+  <text x="87.3" y="169.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="232.7" y="169.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+  <text x="232.7" y="30.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">C</text>
+  <text x="87.3" y="30.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">D</text>
+  <text x="233.7" y="130.9" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">E</text>
+  <text x="195.0" y="126.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">T</text>
+</svg>

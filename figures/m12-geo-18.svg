@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 중심각 90° 인 부채꼴 OAB, 현 AB 와 호 사이 색칠 -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <path d="M 245 178 A 150 150 0 0 0 95 28 Z" fill="#dbe4f5" stroke="none"/>
+  <path d="M 245 178 A 150 150 0 0 0 95 28" fill="none" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="95.0" y1="178.0" x2="245.0" y2="178.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="95.0" y1="178.0" x2="95.0" y2="28.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="245.0" y1="178.0" x2="95.0" y2="28.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <polyline points="106.0,178.0 106.0,167.0 95.0,167.0" fill="none" stroke="#1e2a44" stroke-width="1.2"/>
+  <circle cx="95.0" cy="178.0" r="2.6" fill="#1e2a44"/>
+  <text x="85.8" y="187.2" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">O</text>
+  <circle cx="245.0" cy="178.0" r="2.6" fill="#1e2a44"/>
+  <text x="254.2" y="187.2" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="95.0" cy="28.0" r="2.6" fill="#1e2a44"/>
+  <text x="85.8" y="18.8" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+</svg>
