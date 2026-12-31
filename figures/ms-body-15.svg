@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 232" font-family="sans-serif" font-size="16">
+  <!-- A(CO2 높음) 실선, B(낮음) 점선. 두 선은 x < 120.9 에서 겹침(구간 Ⅰ), A 는 x = 188.4 부터 평평(구간 Ⅱ 는 둘 다 평평) -->
+  <rect width="320" height="232" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker></defs>
+  <line x1="44" y1="200" x2="304" y2="200" stroke="#1e2a44" stroke-width="1.6" marker-end="url(#ar)"/>
+  <line x1="44" y1="200" x2="44" y2="22" stroke="#1e2a44" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text x="270" y="220" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">빛의 세기</text>
+  <text x="50" y="14" fill="#1e2a44" font-size="14" text-anchor="start" dominant-baseline="central">광합성 속도</text>
+  <path d="M 44 200 L 120.9 130.8 Q 132.9 120 146.9 120 L 290 120" fill="none" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M 44 200 L 176.4 80.8 Q 188.4 70 202.4 70 L 290 70" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <text x="300" y="70" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="300" y="120" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">B</text>
+  <line x1="120.9" y1="34" x2="120.9" y2="200" stroke="#1e2a44" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="202.4" y1="34" x2="202.4" y2="200" stroke="#1e2a44" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="82.5" y="40" fill="#1e2a44" font-size="17" text-anchor="middle" dominant-baseline="central">Ⅰ</text>
+  <text x="246.2" y="40" fill="#1e2a44" font-size="17" text-anchor="middle" dominant-baseline="central">Ⅱ</text>
+</svg>

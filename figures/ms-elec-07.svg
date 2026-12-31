@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" font-family="sans-serif" font-size="16">
+  <!-- 대전되지 않은 검전기 금속판 위로 (−)대전체를 가까이 함, 금속박이 벌어짐. 판·박의 전하 표시는 없음 -->
+  <rect width="320" height="230" fill="#ffffff"/>
+  <rect x="95" y="14" width="130" height="24" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="112.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">−</text>
+  <text x="136.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">−</text>
+  <text x="160.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">−</text>
+  <text x="184.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">−</text>
+  <text x="208.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">−</text>
+  <text x="268.0" y="26.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">대전체</text>
+  <line x1="110.0" y1="66.0" x2="210.0" y2="66.0" stroke="#1e2a44" stroke-width="4"/>
+  <text x="262.0" y="66.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">금속판</text>
+  <line x1="160.0" y1="66.0" x2="160.0" y2="150.0" stroke="#1e2a44" stroke-width="2.2"/>
+  <polyline points="130.0,110.0 130.0,120.0 95.0,140.0 95.0,215.0 225.0,215.0 225.0,140.0 190.0,120.0 190.0,110.0" fill="none" stroke="#1e2a44" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="130.0" y1="110.0" x2="190.0" y2="110.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="160.0" y1="150.0" x2="140.0" y2="192.0" stroke="#1e2a44" stroke-width="2.6"/>
+  <line x1="160.0" y1="150.0" x2="180.0" y2="192.0" stroke="#1e2a44" stroke-width="2.6"/>
+  <line x1="198.0" y1="180.0" x2="240.0" y2="180.0" stroke="#1e2a44" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="268.0" y="180.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">금속박</text>
+</svg>

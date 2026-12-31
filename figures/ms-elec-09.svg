@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif" font-size="16">
+  <!-- 전압 12 V 전원에 6 Ω, 3 Ω 저항을 병렬 연결, 전원 쪽 도선에 전류계 A -->
+  <rect width="320" height="210" fill="#ffffff"/>
+  <line x1="60.0" y1="77.5" x2="60.0" y2="103.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="46.0" y1="103.5" x2="74.0" y2="103.5" stroke="#1e2a44" stroke-width="2.2"/>
+  <line x1="53.0" y1="111.5" x2="67.0" y2="111.5" stroke="#1e2a44" stroke-width="4"/>
+  <line x1="60.0" y1="111.5" x2="60.0" y2="137.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="60.0" y1="40.0" x2="60.0" y2="77.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="60.0" y1="137.5" x2="60.0" y2="175.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="60.0" y1="40.0" x2="110.0" y2="40.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="124.0" cy="40.0" r="14.0" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="124.0" y="40.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">A</text>
+  <line x1="138.0" y1="40.0" x2="270.0" y2="40.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="60.0" y1="175.0" x2="270.0" y2="175.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="190.0" y1="40.0" x2="190.0" y2="77.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <polyline points="190.0,77.5 190.0,83.5 183.0,87.5 197.0,95.5 183.0,103.5 197.0,111.5 183.0,119.5 197.0,127.5 190.0,131.5 190.0,137.5" fill="none" stroke="#1e2a44" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="190.0" y1="137.5" x2="190.0" y2="175.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="270.0" y1="40.0" x2="270.0" y2="77.5" stroke="#1e2a44" stroke-width="1.8"/>
+  <polyline points="270.0,77.5 270.0,83.5 263.0,87.5 277.0,95.5 263.0,103.5 277.0,111.5 263.0,119.5 277.0,127.5 270.0,131.5 270.0,137.5" fill="none" stroke="#1e2a44" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="270.0" y1="137.5" x2="270.0" y2="175.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="160.0" y="107.5" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">6 Ω</text>
+  <text x="240.0" y="107.5" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">3 Ω</text>
+  <text x="28.0" y="107.5" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">12 V</text>
+  <text x="84.0" y="93.5" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">+</text>
+</svg>

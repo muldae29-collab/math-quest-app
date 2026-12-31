@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- l ∥ m, 꺾인 선 A–P–Q–B, A 28°, P 70°, B 34°, Q x -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <line x1="20.0" y1="32.0" x2="290.0" y2="32.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="20.0" y1="172.0" x2="290.0" y2="172.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="304.0" y="32.0" fill="#1e2a44" font-style="italic" text-anchor="middle" dominant-baseline="central">l</text>
+  <text x="304.0" y="172.0" fill="#1e2a44" font-style="italic" text-anchor="middle" dominant-baseline="central">m</text>
+  <line x1="62.0" y1="32.0" x2="149.8" y2="78.7" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="149.8" y1="78.7" x2="97.9" y2="125.3" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="97.9" y1="125.3" x2="167.1" y2="172.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <path d="M 96.0 32.0 A 34 34 0 0 1 92.0 48.0" fill="none" stroke="#1e2a44" stroke-width="1.3"/>
+  <text x="118.3" y="46.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">28°</text>
+  <path d="M 135.6 71.2 A 16 16 0 0 0 137.9 89.4" fill="none" stroke="#1e2a44" stroke-width="1.3"/>
+  <text x="116.0" y="82.8" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">70°</text>
+  <path d="M 137.1 172.0 A 30 30 0 0 1 142.3 155.2" fill="none" stroke="#1e2a44" stroke-width="1.3"/>
+  <text x="115.5" y="156.2" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">34°</text>
+  <path d="M 109.8 114.6 A 16 16 0 0 1 111.2 134.3" fill="none" stroke="#1e2a44" stroke-width="1.3"/>
+  <text x="127.9" y="123.2" fill="#1e2a44" font-size="15" font-style="italic" text-anchor="middle" dominant-baseline="central">x</text>
+  <circle cx="62.0" cy="32.0" r="2.6" fill="#1e2a44"/>
+  <text x="62.0" y="19.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">A</text>
+  <circle cx="149.8" cy="78.7" r="2.6" fill="#1e2a44"/>
+  <text x="162.8" y="78.7" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">P</text>
+  <circle cx="97.9" cy="125.3" r="2.6" fill="#1e2a44"/>
+  <text x="84.9" y="125.3" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">Q</text>
+  <circle cx="167.1" cy="172.0" r="2.6" fill="#1e2a44"/>
+  <text x="167.1" y="186.0" fill="#1e2a44" text-anchor="middle" dominant-baseline="central">B</text>
+</svg>

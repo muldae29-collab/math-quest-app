@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif" font-size="16">
+  <!-- 마찰 없는 레일. A 높이 10 m, B 높이 4 m (1 m = 15 px) -->
+  <rect width="320" height="210" fill="#ffffff"/>
+  <line x1="10.0" y1="190.0" x2="310.0" y2="190.0" stroke="#1e2a44" stroke-width="2"/>
+  <polyline points="40,40.0 45,40.7 50,42.7 55,46.1 60,50.7 65,56.5 70,63.3 75,71.0 80,79.5 85,88.5 90,97.9 95,107.5 100,117.1 105,126.5 110,135.5 115,144.0 120,151.7 125,158.5 130,164.3 135,168.9 140,172.3 145,174.3 150,175.0 155,174.7 160,173.9 165,172.5 170,170.7 175,168.4 180,165.7 185,162.7 190,159.5 195,156.0 200,152.5 205,149.0 210,145.5 215,142.3 220,139.3 225,136.6 230,134.3 235,132.5 240,131.1 245,130.3 250,130.0 255,130.3 260,131.1 265,132.5 270,134.3 275,136.6 280,139.3 285,142.3 290,145.5" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <circle cx="40" cy="40.0" r="3" fill="#1e2a44"/>
+  <circle cx="250" cy="130.0" r="3" fill="#1e2a44"/>
+  <rect x="30" y="24.0" width="20" height="12" fill="none" stroke="#1e2a44" stroke-width="1.6"/>
+  <text x="62.0" y="26.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">A</text>
+  <text x="252.0" y="114.0" fill="#1e2a44" font-size="16" text-anchor="middle" dominant-baseline="central">B</text>
+  <line x1="18.0" y1="40.0" x2="18.0" y2="190.0" stroke="#1e2a44" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="24.0" y="115.0" fill="#1e2a44" font-size="14" text-anchor="start" dominant-baseline="central">10 m</text>
+  <line x1="290.0" y1="130.0" x2="290.0" y2="190.0" stroke="#1e2a44" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="250.0" y1="130.0" x2="290.0" y2="130.0" stroke="#1e2a44" stroke-width="1.0" stroke-dasharray="2 3"/>
+  <text x="296.0" y="150.0" fill="#1e2a44" font-size="14" text-anchor="start" dominant-baseline="central">4 m</text>
+  <text x="160.0" y="204.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">지면</text>
+</svg>

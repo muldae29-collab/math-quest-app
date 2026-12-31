@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif" font-size="16">
+  <!-- 질산 칼륨 수용액 적신 거름종이, 왼쪽 집게 (+)극, 오른쪽 집게 (-)극, 가운데 혼합 수용액 점 -->
+  <rect width="320" height="200" fill="#ffffff"/>
+  <rect x="110" y="18" width="100" height="34" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <text x="160.0" y="35.0" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">전원 장치</text>
+  <text x="100.0" y="62.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">(+)극</text>
+  <text x="222.0" y="62.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">(−)극</text>
+  <line x1="122.0" y1="52.0" x2="122.0" y2="58.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <line x1="198.0" y1="52.0" x2="198.0" y2="58.0" stroke="#1e2a44" stroke-width="1.8"/>
+  <path d="M 122 58 L 122 72 L 40 72 L 40 112" fill="none" stroke="#1e2a44" stroke-width="1.8"/>
+  <path d="M 198 58 L 198 72 L 280 72 L 280 112" fill="none" stroke="#1e2a44" stroke-width="1.8"/>
+  <rect x="30" y="112" width="260" height="34" fill="#ffffff" stroke="#1e2a44" stroke-width="1.6"/>
+  <rect x="30" y="106" width="20" height="46" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <rect x="270" y="106" width="20" height="46" fill="#ffffff" stroke="#1e2a44" stroke-width="1.8"/>
+  <circle cx="160" cy="129" r="7" fill="#1e2a44"/>
+  <text x="40.0" y="168.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">집게</text>
+  <text x="280.0" y="168.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">집게</text>
+  <line x1="160.0" y1="138.0" x2="160.0" y2="160.0" stroke="#1e2a44" stroke-width="1.2"/>
+  <text x="160.0" y="172.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">혼합 수용액</text>
+  <text x="160.0" y="192.0" fill="#1e2a44" font-size="14" text-anchor="middle" dominant-baseline="central">질산 칼륨 수용액을 적신 거름종이</text>
+</svg>

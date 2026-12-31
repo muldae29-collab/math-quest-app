@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 236" font-family="sans-serif" font-size="16">
+  <!-- 앞에서 본 심장: A 우심방·B 우심실·C 좌심방·D 좌심실, (가) 대정맥·(나) 폐동맥·(다) 폐정맥·(라) 대동맥. 벽 두께는 일부러 같게 -->
+  <rect width="330" height="236" fill="#ffffff"/>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker></defs>
+  <rect x="80" y="70" width="80" height="62" rx="10" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <text x="120" y="101.0" fill="#1e2a44" font-size="20" text-anchor="middle" dominant-baseline="central">A</text>
+  <rect x="180" y="70" width="80" height="62" rx="10" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <text x="220" y="101.0" fill="#1e2a44" font-size="20" text-anchor="middle" dominant-baseline="central">C</text>
+  <rect x="80" y="140" width="80" height="80" rx="10" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <text x="120" y="180.0" fill="#1e2a44" font-size="20" text-anchor="middle" dominant-baseline="central">B</text>
+  <rect x="180" y="140" width="80" height="80" rx="10" fill="none" stroke="#1e2a44" stroke-width="2.2"/>
+  <text x="220" y="180.0" fill="#1e2a44" font-size="20" text-anchor="middle" dominant-baseline="central">D</text>
+  <path d="M 110 132 L 120 140 L 130 132" fill="none" stroke="#1e2a44" stroke-width="1.6"/>
+  <path d="M 210 132 L 220 140 L 230 132" fill="none" stroke="#1e2a44" stroke-width="1.6"/>
+  <line x1="120" y1="26" x2="120" y2="68" stroke="#1e2a44" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="120" y="14" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">(가)</text>
+  <line x1="220" y1="26" x2="220" y2="68" stroke="#1e2a44" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="220" y="14" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">(다)</text>
+  <polyline points="80,190 46,190 46,30" fill="none" stroke="#1e2a44" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="22" y="110" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">(나)</text>
+  <polyline points="260,190 284,190 284,30" fill="none" stroke="#1e2a44" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="305" y="110" fill="#1e2a44" font-size="15" text-anchor="middle" dominant-baseline="central">(라)</text>
+</svg>

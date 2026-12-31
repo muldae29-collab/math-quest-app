@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" font-family="sans-serif" font-size="16">
+  <!-- 두 반 A, B 의 점수 상자그림 -->
+  <rect width="340" height="190" fill="#ffffff"/>
+  <text x="8" y="45" fill="#1e2a44">A</text>
+  <line x1="50.0" y1="40" x2="117.5" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="185.0" y1="40" x2="252.5" y2="40" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="50.0" y1="32" x2="50.0" y2="48" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="252.5" y1="32" x2="252.5" y2="48" stroke="#1e2a44" stroke-width="2"/>
+  <rect x="117.5" y="25" width="67.5" height="30" fill="#dce6f7" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="149.0" y1="25" x2="149.0" y2="55" stroke="#1e2a44" stroke-width="3"/>
+  <text x="8" y="100" fill="#1e2a44">B</text>
+  <line x1="86.0" y1="95" x2="122.0" y2="95" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="167.0" y1="95" x2="297.5" y2="95" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="86.0" y1="87" x2="86.0" y2="103" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="297.5" y1="87" x2="297.5" y2="103" stroke="#1e2a44" stroke-width="2"/>
+  <rect x="122.0" y="80" width="45.0" height="30" fill="#dce6f7" stroke="#1e2a44" stroke-width="2"/>
+  <line x1="140.0" y1="80" x2="140.0" y2="110" stroke="#1e2a44" stroke-width="3"/>
+  <line x1="50" y1="140" x2="320" y2="140" stroke="#1e2a44" stroke-width="1.5"/>
+  <line x1="50.0" y1="140" x2="50.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="50.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">40</text>
+  <line x1="95.0" y1="140" x2="95.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="95.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">50</text>
+  <line x1="140.0" y1="140" x2="140.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="140.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">60</text>
+  <line x1="185.0" y1="140" x2="185.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="185.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">70</text>
+  <line x1="230.0" y1="140" x2="230.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="230.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">80</text>
+  <line x1="275.0" y1="140" x2="275.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="275.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">90</text>
+  <line x1="320.0" y1="140" x2="320.0" y2="146" stroke="#1e2a44" stroke-width="1.5"/>
+  <text x="320.0" y="162" fill="#6a7184" font-size="13" text-anchor="middle">100</text>
+</svg>
